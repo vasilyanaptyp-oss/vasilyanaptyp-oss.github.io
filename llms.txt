@@ -35,6 +35,12 @@
 - [Strona internetowa dla warsztatu samochodowego](https://vasylian.com/pl/strona-internetowa-dla-warsztatu-samochodowego/) (Polish)
 - [Strona internetowa dla firmy instalacyjnej | Artur Vasilyan](https://vasylian.com/pl/strona-internetowa-dla-firmy-instalacyjnej/) (Polish)
 
+## Case studies (screenshots and measured numbers)
+- [Buvvide.lv](https://vasylian.com/work/buvvide/): Buvvide.lv case study: new storefront for 11 356 products and an admin panel
+- [Dvatone](https://vasylian.com/work/dvatone/): Dvatone case study: website for a multicolour paint brand
+- [CONSTRUCTA](https://vasylian.com/work/constructa/): CONSTRUCTA case study: construction company website with 17 projects
+- [ohhwellness.com](https://vasylian.com/work/ohhwellness/): ohhwellness.com case study: personal brand website
+
 ## Client sites on their own domains
 - V & M Būve: https://vmbuve.lv/
 - CONSTRUCTA: https://constructa.lv/
