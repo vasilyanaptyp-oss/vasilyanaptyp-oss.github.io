@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Embed demo</title>
+<style>body{margin:0;padding:16px;font:16px system-ui,sans-serif;background:#fff;color:#111}h2{margin:24px 0 8px;font-size:1rem}iframe{display:block;max-width:1100px;margin:0 auto;outline:1px dashed #bbb}</style>
+</head>
+<body>
+<h1 style="font-size:1.2rem;margin:0">Embed demo</h1>
+<h2>betons</h2>
+<iframe src="../k/betons.html?l=lv" data-slug="betons" title="Betona kalkulators" style="width:100%;border:0" height="1780"></iframe>
+<h2>bloki</h2>
+<iframe src="../k/bloki.html?l=lv" data-slug="bloki" title="Mūra bloku un ķieģeļu kalkulators" style="width:100%;border:0" height="1630"></iframe>
+<h2>jumts</h2>
+<iframe src="../k/jumts.html?l=lv" data-slug="jumts" title="Jumta seguma kalkulators" style="width:100%;border:0" height="2050"></iframe>
+<h2>krasa</h2>
+<iframe src="../k/krasa.html?l=lv" data-slug="krasa" title="Krāsas patēriņa kalkulators" style="width:100%;border:0" height="1500"></iframe>
+<h2>flizes</h2>
+<iframe src="../k/flizes.html?l=lv" data-slug="flizes" title="Flīžu kalkulators" style="width:100%;border:0" height="1960"></iframe>
+<h2>regipsis</h2>
+<iframe src="../k/regipsis.html?l=lv" data-slug="regipsis" title="Ģipškartona kalkulators" style="width:100%;border:0" height="1610"></iframe>
+<h2>gridas</h2>
+<iframe src="../k/gridas.html?l=lv" data-slug="gridas" title="Grīdas seguma kalkulators" style="width:100%;border:0" height="1800"></iframe>
+<h2>tapetes</h2>
+<iframe src="../k/tapetes.html?l=lv" data-slug="tapetes" title="Tapešu kalkulators" style="width:100%;border:0" height="1310"></iframe>
+<h2>armatura</h2>
+<iframe src="../k/armatura.html?l=lv" data-slug="armatura" title="Armatūras kalkulators" style="width:100%;border:0" height="2210"></iframe>
+<h2>jauda</h2>
+<iframe src="../k/jauda.html?l=lv" data-slug="jauda" title="Kondicionētāja un apkures jaudas kalkulators" style="width:100%;border:0" height="1850"></iframe>
+<script>
+(function () {
+  var m = /[?&]l=([a-z]{2})/.exec(location.search);
+  if (!m) return;
+  [].forEach.call(document.querySelectorAll('iframe'), function (f) { f.src = f.getAttribute('src').replace(/?l=[a-z]{2}/, '?l=' + m[1]); });
+})();
+</script>
+</body>
+</html>
