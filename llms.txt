@@ -25,7 +25,7 @@
 - [CONSTRUCTA](https://vasylian.com/work/constructa/): CONSTRUCTA case study: construction company website with 17 projects
 - [ohhwellness.com](https://vasylian.com/work/ohhwellness/): ohhwellness.com case study: personal brand website
 
-## Pages by trade and price
+## Pages by trade, town and price
 - [Construction company website from 300 € | Artur Vasilyan](https://vasylian.com/websites-for-construction-companies/) (English)
 - [Small business website: 300 € one-time | Artur Vasilyan](https://vasylian.com/website-cost-small-business/) (English)
 - [Mājaslapa būvniecības uzņēmumam no 300 € | Artur Vasilyan](https://vasylian.com/lv/majaslapa-buvniecibas-uznemumam/) (Latvian)
@@ -40,6 +40,9 @@
 - [Mājaslapa grāmatvedim un grāmatvedības birojam no 300 €](https://vasylian.com/lv/majaslapa-gramatvedim/) (Latvian)
 - [Mājaslapa transporta un loģistikas uzņēmumam no 300 €](https://vasylian.com/lv/majaslapa-transporta-uznemumam/) (Latvian)
 - [Mājaslapa skaistumkopšanas salonam no 300 €](https://vasylian.com/lv/majaslapa-skaistumkopsanas-salonam/) (Latvian)
+- [Mājaslapu izstrāde Rīgā no 300 € | Artur Vasilyan](https://vasylian.com/lv/majaslapu-izstrade-riga/) (Latvian)
+- [Mājaslapas izveide Jelgavā no 300 € | Artur Vasilyan](https://vasylian.com/lv/majaslapas-izveide-jelgava/) (Latvian)
+- [Mājas lapas izveide Daugavpilī no 300 € | Artur Vasilyan](https://vasylian.com/lv/majas-lapas-izveide-daugavpils/) (Latvian)
 - [Koduleht ehitusettevõttele alates 300 € | Artur Vasilyan](https://vasylian.com/ee/koduleht-ehitusettevottele/) (Estonian)
 - [Kodulehe tegemise hind 2026: alates 300 € ühekordselt](https://vasylian.com/ee/kodulehe-tegemine-hind/) (Estonian)
 - [Koduleht autoteenindusele alates 300 € | Artur Vasilyan](https://vasylian.com/ee/koduleht-autoteenindusele/) (Estonian)
@@ -52,6 +55,11 @@
 - [Koduleht raamatupidamisbüroole ja raamatupidajale](https://vasylian.com/ee/koduleht-raamatupidamisburoole/) (Estonian)
 - [Koduleht transpordi- ja logistikafirmale alates 300 €](https://vasylian.com/ee/koduleht-transpordifirmale/) (Estonian)
 - [Koduleht ilusalongile: hinnakiri ja broneerimine, 300 €](https://vasylian.com/ee/koduleht-ilusalongile/) (Estonian)
+- [Kodulehe tegemine Tallinnas alates 300 € | Artur Vasilyan](https://vasylian.com/ee/kodulehe-tegemine-tallinnas/) (Estonian)
+- [Kodulehe tegemine Tartus alates 300 € | Artur Vasilyan](https://vasylian.com/ee/kodulehe-tegemine-tartus/) (Estonian)
+- [Kodulehe tegemine Pärnus alates 300 € | Artur Vasilyan](https://vasylian.com/ee/kodulehe-tegemine-parnus/) (Estonian)
+- [Kodulehe loomine Narvas alates 300 € | Artur Vasilyan](https://vasylian.com/ee/kodulehe-loomine-narvas/) (Estonian)
+- [Kodulehe loomine Rakveres alates 300 € | Artur Vasilyan](https://vasylian.com/ee/kodulehe-loomine-rakveres/) (Estonian)
 - [Svetainių kūrimas statybos įmonėms nuo 300 €](https://vasylian.com/lt/svetaine-statybos-imonei/) (Lithuanian)
 - [Svetainės kūrimo kaina 2026: nuo 300 € vieną kartą](https://vasylian.com/lt/svetaines-kurimas-kaina/) (Lithuanian)
 - [Svetainė autoservisui nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetaine-autoservisui/) (Lithuanian)
@@ -64,6 +72,11 @@
 - [Svetainė buhalterinės apskaitos įmonei ir buhalteriui](https://vasylian.com/lt/svetaine-buhalterines-apskaitos-imonei/) (Lithuanian)
 - [Svetainė transporto ir logistikos įmonei nuo 300 €](https://vasylian.com/lt/svetaine-transporto-imonei/) (Lithuanian)
 - [Svetainė grožio salonui: kainos ir registracija, nuo 300 €](https://vasylian.com/lt/svetaine-grozio-salonui/) (Lithuanian)
+- [Svetainių kūrimas Vilniuje nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetainiu-kurimas-vilniuje/) (Lithuanian)
+- [Svetainių kūrimas Kaune nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetainiu-kurimas-kaune/) (Lithuanian)
+- [Svetainių kūrimas Klaipėdoje nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetainiu-kurimas-klaipedoje/) (Lithuanian)
+- [Svetainių kūrimas Šiauliuose nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetainiu-kurimas-siauliuose/) (Lithuanian)
+- [Svetainių kūrimas Panevėžyje nuo 300 € | Artur Vasilyan](https://vasylian.com/lt/svetainiu-kurimas-panevezyje/) (Lithuanian)
 - [Strona internetowa dla firmy budowlanej od 1 990 zł](https://vasylian.com/pl/strona-internetowa-dla-firmy-budowlanej/) (Polish)
 - [Ile kosztuje strona internetowa w 2026? Od 1 990 zł](https://vasylian.com/pl/ile-kosztuje-strona-internetowa-dla-firmy/) (Polish)
 - [Strona internetowa dla warsztatu samochodowego](https://vasylian.com/pl/strona-internetowa-dla-warsztatu-samochodowego/) (Polish)

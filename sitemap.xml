@@ -620,6 +620,14 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://vasylian.com/ee/koduleht-ilusalongile/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://vasylian.com/lt/svetaine-grozio-salonui/"/>
   </url>
+  <url><loc>https://vasylian.com/lv/majaslapu-izstrade-riga/</loc><lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://vasylian.com/lv/majaslapu-izstrade-riga/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vasylian.com/ru/sozdanie-saitov-riga/"/>
+  </url>
+  <url><loc>https://vasylian.com/lv/majaslapas-izveide-jelgava/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/lv/majas-lapas-izveide-daugavpils/</loc><lastmod>2026-12-10</lastmod>
+  </url>
   <url><loc>https://vasylian.com/ee/koduleht-ehitusettevottele/</loc><lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vasylian.com/websites-for-construction-companies/"/>
     <xhtml:link rel="alternate" hreflang="lv" href="https://vasylian.com/lv/majaslapa-buvniecibas-uznemumam/"/>
@@ -687,6 +695,16 @@
     <xhtml:link rel="alternate" hreflang="lv" href="https://vasylian.com/lv/majaslapa-skaistumkopsanas-salonam/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://vasylian.com/ee/koduleht-ilusalongile/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://vasylian.com/lt/svetaine-grozio-salonui/"/>
+  </url>
+  <url><loc>https://vasylian.com/ee/kodulehe-tegemine-tallinnas/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/ee/kodulehe-tegemine-tartus/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/ee/kodulehe-tegemine-parnus/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/ee/kodulehe-loomine-narvas/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/ee/kodulehe-loomine-rakveres/</loc><lastmod>2026-12-10</lastmod>
   </url>
   <url><loc>https://vasylian.com/lt/svetaine-statybos-imonei/</loc><lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vasylian.com/websites-for-construction-companies/"/>
@@ -756,6 +774,16 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://vasylian.com/ee/koduleht-ilusalongile/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://vasylian.com/lt/svetaine-grozio-salonui/"/>
   </url>
+  <url><loc>https://vasylian.com/lt/svetainiu-kurimas-vilniuje/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/lt/svetainiu-kurimas-kaune/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/lt/svetainiu-kurimas-klaipedoje/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/lt/svetainiu-kurimas-siauliuose/</loc><lastmod>2026-12-10</lastmod>
+  </url>
+  <url><loc>https://vasylian.com/lt/svetainiu-kurimas-panevezyje/</loc><lastmod>2026-12-10</lastmod>
+  </url>
   <url><loc>https://vasylian.com/pl/strona-internetowa-dla-firmy-budowlanej/</loc><lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vasylian.com/websites-for-construction-companies/"/>
     <xhtml:link rel="alternate" hreflang="lv" href="https://vasylian.com/lv/majaslapa-buvniecibas-uznemumam/"/>
@@ -807,7 +835,9 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://vasylian.com/ee/kodulehe-uuendamine/"/>
     <xhtml:link rel="alternate" hreflang="lt" href="https://vasylian.com/lt/svetaines-atnaujinimas/"/>
   </url>
-  <url><loc>https://vasylian.com/ru/sozdanie-saitov-riga/</loc><lastmod>2026-11-28</lastmod>
+  <url><loc>https://vasylian.com/ru/sozdanie-saitov-riga/</loc><lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://vasylian.com/lv/majaslapu-izstrade-riga/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vasylian.com/ru/sozdanie-saitov-riga/"/>
   </url>
   <url><loc>https://vasylian.com/se/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vasylian.com/se/vad-kostar-en-hemsida/</loc><lastmod>2026-12-10</lastmod></url>
@@ -817,4 +847,5 @@
   <url><loc>https://vasylian.com/se/hemsida-for-vvs-firma/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vasylian.com/se/hemsida-for-stadfirma/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vasylian.com/se/hemsida-for-snickare/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://vasylian.com/fi/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
