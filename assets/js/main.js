@@ -47,7 +47,22 @@ if (k === 'mail') a.href = 'mailto:' + D.mail + '?subject=' + encodeURIComponent
 });
 };
 form.addEventListener('input', hrefs);
-form.addEventListener('submit', function (e) { e.preventDefault(); hrefs(); var w = $('[data-send=wa]', form); if (w) w.click(); });
+var sendWa = function () { hrefs(); var w = $('[data-send=wa]', form); if (w) w.click(); };
+form.addEventListener('submit', function (e) { e.preventDefault(); sendWa(); });
+var fields = $$('input', form);
+fields.forEach(function (f, i) {
+f.addEventListener('keydown', function (e) {
+if (e.key !== 'Enter' || e.isComposing) return;
+e.preventDefault();
+if (i < fields.length - 1) fields[i + 1].focus(); else sendWa();
+});
+});
+var ml = $('[data-send=mail]', form);
+if (ml && note && note.getAttribute('data-mailcopied')) ml.addEventListener('click', function () {
+var t = text();
+var show = function () { note.textContent = note.getAttribute('data-mailcopied'); note.classList.add('is-ok'); setTimeout(function () { note.textContent = noteText; note.classList.toggle('is-ok', false); }, 15000); };
+if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(show, show); else show();
+});
 var tg = $('[data-send=tg]', form);
 if (tg) tg.addEventListener('click', function () {
 var t = text();
