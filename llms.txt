@@ -20,7 +20,7 @@
 
 ## Portfolio and case studies (screenshots and measured numbers)
 - [All work](https://vasylian.com/work/)
-- [Buvvide.lv](https://vasylian.com/work/buvvide/): Buvvide.lv case study: new storefront for 11 356 products and an admin panel
+- [Buvvide.lv](https://vasylian.com/work/buvvide/): Buvvide.lv case study: the first shop on BtoB v.2, 11 356 products
 - [Dvatone](https://vasylian.com/work/dvatone/): Dvatone case study: website for a multicolour paint brand
 - [CONSTRUCTA](https://vasylian.com/work/constructa/): CONSTRUCTA case study: construction company website with 17 projects
 - [ohhwellness.com](https://vasylian.com/work/ohhwellness/): ohhwellness.com case study: personal brand website
@@ -32,6 +32,17 @@
 - [Semar kitchens](https://vasylian.com/work/semar/): Semar kitchens case study: website for a kitchen maker in Estonia
 - [ThermoHeart](https://vasylian.com/work/thermoheart/): ThermoHeart case study: heat pump company website in Estonia
 - [Ventsistema](https://vasylian.com/work/ventsistema/): Ventsistema case study: ventilation company website with a 3D recuperator
+
+## Product: BtoB v.2
+BtoB v.2, my online shop and admin panel for trading companies with a large catalogue (first shop: Buvvide.lv)
+- [BtoB v.2: online shop and admin panel for trading companies | Artur Vasilyan](https://vasylian.com/btob-v2/) (English)
+- [BtoB v.2: interneta veikals un admin panelis tirdzniecības uzņēmumiem | Artur Vasilyan](https://vasylian.com/lv/btob-v2/) (Latvian)
+- [BtoB v.2: el. parduotuvė ir administravimo skydelis prekybos įmonėms | Artur Vasilyan](https://vasylian.com/lt/btob-v2/) (Lithuanian)
+- [BtoB v.2: e-pood ja haldusliides kaubandusettevõtetele | Artur Vasilyan](https://vasylian.com/ee/btob-v2/) (Estonian)
+- [BtoB v.2: sklep internetowy i panel dla firm handlowych | Artur Vasilyan](https://vasylian.com/pl/btob-v2/) (Polish)
+- [BtoB v.2: Onlineshop mit Verwaltung für Handelsfirmen | Artur Vasilyan](https://vasylian.com/de/btob-v2/) (German)
+- [BtoB v.2: інтернет-магазин і адмінпанель для торгових компаній | Артур Васильян](https://vasylian.com/ua/btob-v2/) (Ukrainian)
+- [BtoB v.2: интернет-магазин и админ-панель для торговых компаний | Артур Васильян](https://vasylian.com/ru/btob-v2/) (Russian)
 
 ## Pages by trade, town and price
 - [Construction company website from 300 € | Artur Vasilyan](https://vasylian.com/websites-for-construction-companies/) (English)
