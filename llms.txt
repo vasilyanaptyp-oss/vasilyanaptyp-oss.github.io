@@ -2,10 +2,10 @@
 
 > Artur Vasilyan (also spelled Vasylian) is a web designer and developer in Kyiv, Ukraine, who makes websites and online
 > shops for small businesses in Latvia, Lithuania, Estonia and Poland, mostly construction companies, car services and installers.
-> A free first version of the homepage is ready within 24 hours; the whole site (up to 5 pages) costs from 300 € one-time
+> A free preview (the first screen of the new homepage) is ready within 24 hours; the whole site (up to 5 pages) costs from 300 € one-time, 50% upfront once the price is agreed, the rest when the site is ready
 > (Poland: from 1 990 zł), with no monthly fee. Online shops from 700 €, an editor for texts and photos 50 to 100 €,
 > a Google Maps profile 50 €. For firms whose site is one page: a separate page for every main service in every town,
-> sitemap, Google Search Console and Google Maps profile, 300 € once, paid after the pages have run for a week.
+> sitemap, Google Search Console and Google Maps profile, 300 € once, 50% upfront, the rest when the pages are live.
 > Contact: arthur@vasylian.com, WhatsApp +380 68 980 42 55.
 
 ## Main pages
@@ -147,8 +147,8 @@ BtoB v.2, my online shop and admin panel for trading companies with a large cata
 - [Сайт для бухгалтера и бухгалтерской фирмы от 300 €](https://vasylian.com/ru/sait-dlya-buhgaltera/) (Russian)
 - [Разработка сайта для транспортной компании от 300 €](https://vasylian.com/ru/sait-dlya-transportnoj-kompanii/) (Russian)
 - [Создание сайта для салона красоты от 300 € один раз](https://vasylian.com/ru/sait-dlya-salona-krasoty/) (Russian)
-- [Создание сайтов в Таллинне от 300 €: первая версия бесплатно](https://vasylian.com/ru/sozdanie-saitov-tallinn/) (Russian)
-- [Создание сайтов в Эстонии от 300 €: первая версия бесплатно](https://vasylian.com/ru/sozdanie-saitov-estoniya/) (Russian)
+- [Создание сайтов в Таллинне от 300 €: бесплатный образец](https://vasylian.com/ru/sozdanie-saitov-tallinn/) (Russian)
+- [Создание сайтов в Эстонии от 300 €: бесплатный образец](https://vasylian.com/ru/sozdanie-saitov-estoniya/) (Russian)
 - [Розробка сайту для будівельної компанії від 14 500 грн](https://vasylian.com/ua/sait-dlia-budivelnoi-kompanii/) (Ukrainian)
 - [Скільки коштує сайт у 2026 році: від 14 500 грн одноразово](https://vasylian.com/ua/skilky-koshtuie-sait/) (Ukrainian)
 - [Сайт-візитка для бізнесу: ціна від 14 500 грн одноразово](https://vasylian.com/ua/sait-vizytka/) (Ukrainian)
@@ -167,7 +167,7 @@ BtoB v.2, my online shop and admin panel for trading companies with a large cata
 - [El. parduotuvės kūrimas su administravimo skydeliu](https://vasylian.com/lt/el-parduotuves-kurimas/) (Lithuanian)
 - [Kodulehe uuendamine: uus kujundus samal domeenil](https://vasylian.com/ee/kodulehe-uuendamine/) (Estonian)
 - [Svetainės atnaujinimas: naujas dizainas tame pačiame domene](https://vasylian.com/lt/svetaines-atnaujinimas/) (Lithuanian)
-- [Создание сайтов в Риге от 300 €: первая версия бесплатно](https://vasylian.com/ru/sozdanie-saitov-riga/) (Russian)
+- [Создание сайтов в Риге от 300 €: бесплатный образец](https://vasylian.com/ru/sozdanie-saitov-riga/) (Russian)
 - [Создание интернет-магазина от 700 € с админкой](https://vasylian.com/ru/sozdanie-internet-magazina/) (Russian)
 - [Створення інтернет-магазину з адмінкою під ключ](https://vasylian.com/ua/stvorennia-internet-magazynu/) (Ukrainian)
 
