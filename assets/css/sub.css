@@ -32,3 +32,9 @@ h1{line-height:1.04!important;letter-spacing:-.03em!important;text-wrap:balance}
 .mini:not(.mini--hero) dd{font-size:min(22px,calc(100cqw/(var(--w,8)*.74)))!important}.facts dd{font-size:min(28px,calc(100cqw/(var(--w,8)*.74)))!important}.mini--hero dt{font-size:min(24px,calc(100cqw/(var(--w,8)*.74)))!important}
 .guide__b{border-radius:0!important;border-top-width:1px!important}
 .tile a.tile__cs,.ba__arr{color:#b8390a!important}.ftr a{overflow-wrap:break-word;hyphens:auto}
+
+/* owner review 24.12: the caption under a screenshot lost its first letter in the round corner of the figure; price tables lost the last column on a phone; the third filter button of the works page was cut off */
+.gal__d,.gal__m{overflow:visible;border-radius:0}.gal figure span{border-radius:20px}
+@media (max-width:600px){.tbl table{min-width:0;font-size:14px}.tbl th,.tbl td{padding:10px 9px;overflow-wrap:break-word;hyphens:auto}.tbl thead th{font-size:12.5px}}
+@media (max-width:959px){.chips{flex-wrap:wrap;overflow:visible}}
+.built+p{margin-top:24px}.nb{white-space:nowrap}

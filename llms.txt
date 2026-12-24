@@ -3,7 +3,8 @@
 > Artur Vasilyan (also spelled Vasylian) is a web designer and developer in Kyiv, Ukraine, who makes websites and online
 > shops for small businesses in Latvia, Lithuania, Estonia and Poland, mostly construction companies, car services and installers.
 > A free preview (the first screen of the new homepage) is ready within 24 hours; the whole site (up to 5 pages) costs from 300 € one-time, 50% upfront once the price is agreed, the rest when the site is ready
-> (Poland: from 1 990 zł), with no monthly fee. Online shops from 700 €, an editor for texts and photos 50 to 100 €,
+> (Poland: from 1 990 zł), with no monthly fee. Online shops from 700 €
+> (trading companies first get a free trial shop with their own products; 50% upfront, the rest after launch), an editor for texts and photos 50 to 100 €,
 > a Google Maps profile 50 €. For firms whose site is one page: a separate page for every main service in every town,
 > sitemap, Google Search Console and Google Maps profile, 300 € once, 50% upfront, the rest when the pages are live.
 > Contact: arthur@vasylian.com, WhatsApp +380 68 980 42 55.
